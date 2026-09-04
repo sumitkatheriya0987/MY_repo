@@ -7,7 +7,7 @@ function playSong() {
 }
 function unlock() {
   const p = document.getElementById("pass").value.toLowerCase();
-  if (p === "harshu") {
+  if (p === "soumya") {
     document.getElementById("lockScreen").style.display = "none";
     document.getElementById("mainContent").style.display = "block";
   } else {
@@ -36,7 +36,7 @@ function emojiBlast() {
 function unlock() {
   const p = document.getElementById("pass").value.toLowerCase();
 
-  if (p === "harshu") {
+  if (p === "soumya") {
     // lock screen hide
     document.getElementById("lockScreen").style.display = "none";
     document.getElementById("mainContent").style.display = "block";
